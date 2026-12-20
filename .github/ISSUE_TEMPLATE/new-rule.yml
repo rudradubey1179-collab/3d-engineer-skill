@@ -1,0 +1,32 @@
+name: New audit rule
+description: Propose a new static rule for scripts/audit-3d-project.mjs
+labels: [enhancement, rule]
+body:
+  - type: input
+    id: rule-id
+    attributes:
+      label: Proposed rule ID
+      placeholder: THREE-PERF-002 / RAPIER-JOINT-001 / BLENDER-UV-001
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Suggested severity
+      options: [critical, high, medium, low, info]
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Defect caught & remediation
+      description: Explain why this hurts realism, physics stability, or 60 FPS, and how to fix it.
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: Positive and negative examples
+      description: Provide one snippet that should trigger the rule and one that should pass cleanly.
+    validations:
+      required: true

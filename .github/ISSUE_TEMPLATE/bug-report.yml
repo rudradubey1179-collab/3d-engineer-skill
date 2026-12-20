@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a bug in SKILL.md, reference guides, examples, or audit-3d-project.mjs
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the false positive, false negative, API mismatch, or crash.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal reproduction
+      description: Include the snippet or CLI command that reproduces the issue.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Node v22, Blender 4.2, Three.js r170, Rapier3D 0.14

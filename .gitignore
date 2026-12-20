@@ -1,0 +1,17 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+build/
+coverage/
+
+# Python / Blender scratch
+__pycache__/
+*.pyc
+*.blend1
+*.blend2
+
+# Logs & OS files
+*.log
+*.sarif
+.DS_Store
+Thumbs.db
